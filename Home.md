@@ -16,3 +16,6 @@ self-signed 自我憑證
 nslookup   符號名稱伺服器查詢
 
 git pull   將遠端版本拉下來(更新版本)
+
+###  week5
+
