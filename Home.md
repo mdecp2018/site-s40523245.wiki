@@ -19,3 +19,4 @@ git pull   將遠端版本拉下來(更新版本)
 
 ###  week5
 
+熟練python語法
